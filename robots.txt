@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /.git/
+Disallow: /.agents/
+Disallow: /.codex/
+
+Sitemap: https://tranngocduykhanh.github.io/Revox/sitemap.xml
