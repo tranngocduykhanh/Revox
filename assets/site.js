@@ -9,7 +9,7 @@
     { file: 'san-pham.html', label: 'Sản phẩm', match: ['/san-pham', 'san-pham.html'] },
     { file: 'giai-phap.html', label: 'Giải pháp', match: ['giai-phap.html', 'gia-cong-son.html', 'phan-phoi-vat-tu.html', 'dao-tao.html', 'doi-mau.html', 'danh-cho-gara.html', 'danh-cho-detailing.html'] },
     { file: 'du-an.html', label: 'Dự án', match: ['du-an.html'] },
-    { file: 'blog.html', label: 'Kiến thức', match: ['blog.html', '/bai-viet/', 'thu-vien.html', 'sales-kit.html', 'tong-quan-nganh.html', 'ho-so-nang-luc.html', 'ho-so-dau-tu.html', 'cam-nang-garage.html', 'video.html', 'tai-lieu.html', 'quy-trinh.html', 'cau-hoi.html', 'thu-vien-pha-mau.html', 'pha-mau.html'] }
+    { file: 'blog.html', label: 'Kiến thức', match: ['blog.html', '/bai-viet/', 'thu-vien.html', 'sales-kit.html', 'tong-quan-nganh.html', 'ho-so-nang-luc.html', 'ho-so-dau-tu.html', 'cam-nang-garage.html', 'video.html', 'tai-lieu.html', 'quy-trinh.html', 'cau-hoi.html', 'thu-vien-pha-mau.html', 'pha-mau.html', 'ban-pha-mau.html'] }
   ];
   const activeFor = item => {
     const path = location.pathname.toLowerCase();
@@ -17,7 +17,7 @@
   };
   const groups = {
     'blog.html': [
-      ['Khám phá', [['Tất cả kiến thức','blog.html'],['Phối màu 3D','phoi-mau-3d/'],['Bàn pha màu','pha-mau.html'],['Thư viện 200 sắc độ','thu-vien-pha-mau.html#thu-vien']]],
+      ['Khám phá', [['Tất cả kiến thức','blog.html'],['Phối màu 3D','phoi-mau-3d/'],['Bàn pha màu','ban-pha-mau.html'],['Thư viện 200 sắc độ','thu-vien-pha-mau.html#thu-vien']]],
       ['Thực hành', [['Bài viết hướng dẫn','blog.html#huong-dan'],['Quy trình thi công','quy-trinh.html'],['Cẩm nang garage','cam-nang-garage.html'],['Video hướng dẫn','video.html']]],
       ['Tra cứu', [['Tài liệu và biểu mẫu','blog.html#tai-lieu'],['Thư viện hình ảnh','thu-vien.html'],['Danh mục sản phẩm','san-pham.html'],['Bộ sales kit REVOX','sales-kit.html']]],
       ['Ngành và doanh nghiệp', [['Tổng quan ngành','tong-quan-nganh.html'],['Hồ sơ năng lực','ho-so-nang-luc.html'],['Hồ sơ đầu tư và hợp tác','ho-so-dau-tu.html']]]
